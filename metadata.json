@@ -1,0 +1,6 @@
+{
+  "name": "HealthIndia360",
+  "description": "Offline-first 360-degree wellness tracker with on-device Project Down AI insights",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

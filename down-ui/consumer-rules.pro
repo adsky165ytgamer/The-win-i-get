@@ -1,0 +1,2 @@
+-keep class com.projectdown.stack.ui.AdaptiveUiSpec { *; }
+-keep class com.projectdown.stack.ui.DownAnimationEngine { *; }

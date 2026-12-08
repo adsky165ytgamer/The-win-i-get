@@ -1,0 +1,3 @@
+-keep class com.projectdown.stack.ai.DownAiModelSpec { *; }
+-keep class com.projectdown.stack.ai.DownSharedAiPool { *; }
+-keep class com.google.mediapipe.tasks.genai.** { *; }
