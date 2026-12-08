@@ -104,7 +104,7 @@ kotlin {
 chaquopy {
     defaultConfig {
         version = "3.11"
-        buildPython("/usr/bin/python3")
+        buildPython(findProperty("down.buildPython")?.toString() ?: "/usr/bin/python3")
     }
 }
 
